@@ -247,3 +247,160 @@ footer {
         width: 100%;
     }
 }
+
+/* Gallery Video */
+video {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+
+/* Appointment Form */
+
+form {
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+form input,
+form select,
+form textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    outline: 2px solid #96745c;
+    outline-offset: 2px;
+}
+
+form button {
+    margin-top: 20px;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+/* Final Content Page Improvements */
+
+main > .welcome,
+main > .services,
+main > .gallery {
+    max-width: 1100px;
+    margin: 25px auto;
+    width: 95%;
+}
+
+/* Content Images */
+
+.services > img {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 8px;
+}
+
+/* Service Table */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: #FFFFFF;
+}
+
+th,
+td {
+    border: 1px solid #D4DED0;
+    padding: 14px;
+    text-align: left;
+}
+
+th {
+    background-color: #496B50;
+    color: #FFFFFF;
+}
+
+tr:nth-child(even) {
+    background-color: #F5F7F2;
+}
+
+tr:hover {
+    background-color: #E3EBDD;
+}
+
+/* Improved Button Contrast */
+
+.button {
+    background-color: #496B50;
+}
+
+.button:hover {
+    background-color: #2F5036;
+}
+
+/* Keyboard Accessibility */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #496B50;
+    outline-offset: 4px;
+}
+
+/* Improved Mobile Layout */
+
+@media (max-width: 768px) {
+
+    .hero img {
+        height: 250px;
+    }
+
+    .welcome,
+    .services,
+    .gallery {
+        padding: 18px;
+    }
+
+    th,
+    td {
+        padding: 10px;
+        overflow-wrap: anywhere;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    form {
+        padding: 15px;
+    }
+}
